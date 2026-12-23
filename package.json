@@ -6,6 +6,6 @@
     "test:links": "node scripts/check-links.js"
   },
   "devDependencies": {
-    "linkinator": "^7.5.3"
+    "linkinator": "^8.1.0"
   }
 }
