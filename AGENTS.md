@@ -217,8 +217,7 @@ Every change must pass:
 Use one of:
 - axe DevTools browser extension
 - axe CLI in CI
-- pa11y with axe engine
-- GitHub Action with axe
+- The `Site check` job that runs on every pull request (see [ACCESSIBILITY.md](ACCESSIBILITY.md))
 
 No known serious or critical violations may be merged.
 
@@ -245,13 +244,10 @@ Testing must include:
 - Expandable sections (if used)
 - Any embedded media
 
-### 3. CI Enforcement (Recommended)
+### 3. CI Enforcement
 
-If GitHub Actions are introduced:
-
-- Add automated axe checks on PR.
-- Fail the build on serious violations.
-- Optionally integrate pa11y-ci.
+- The `Site check` job runs axe-core on every pull request and fails on new WCAG 2.2 A and AA failures.
+- When you add an important page, add it to `pages` in `.github/workflows/accessibility.yml`.
 
 Accessibility regressions must block merges.
 

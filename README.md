@@ -40,7 +40,7 @@ This project values transparency about the use of AI in its development. The tab
 | AI Tool | Provider | Used for | Used at runtime | Browser-based AI |
 |---|---|---|---|---|
 | GitHub Copilot (Coding Agent) | GitHub / OpenAI | Generating and editing content, templates, framework pages, CSS, JavaScript, and CI configuration throughout the project | No | No |
-| Claude (Sonnet / Opus) | Anthropic | Generating and editing content, templates, framework pages, and code as a coding agent | No | No |
+| Claude (Sonnet / Opus) | Anthropic | Generating and editing content, templates, framework pages, code, and CI configuration as a coding agent | No | No |
 
 **Notes:**
 

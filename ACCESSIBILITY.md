@@ -15,13 +15,13 @@ See also: [Accessibility Statement](/about/accessibility-statement/) for our det
 | Metric | Status / Value |
 | :--- | :--- |
 | **Target Standard** | WCAG 2.2 Level AA |
-| **Testing Method** | Automated (pa11y-ci with axe-core, github/accessibility-scanner) + Manual review |
-| **CI/CD Enforcement** | Link checking, spelling, Jekyll build validation, pa11y-ci accessibility scan, axe-core GitHub Pages scan |
+| **Testing Method** | Automated (shared site check with axe-core, github/accessibility-scanner) + Manual review |
+| **CI/CD Enforcement** | Link checking, spelling, Jekyll build validation, shared site check, axe-core GitHub Pages scan |
 | **Last Full Audit** | February 2026 |
 
 ### What We Test
 
-- **Automated Testing (local build):** We run automated checks on the built site using industry-standard tools (axe-core engine via pa11y-ci, every PR and weekly)
+- **Automated Testing (local build):** The shared site check runs axe-core on key pages of the built site, in light and dark mode, on every PR and weekly
 - **Automated Testing (live site):** `github/accessibility-scanner` scans the live GitHub Pages site with axe-core on every push to `main` and monthly, filing any new violations as GitHub Issues
 - **Manual Testing:** Periodic keyboard-only navigation and screen reader testing
 - **Link Integrity:** Automated link checking on every PR via lychee-action
@@ -162,7 +162,10 @@ Our CI pipeline includes several accessibility-related checks:
 - **Jekyll Build:** Ensures site builds without errors
 - **Link Checking:** Validates all internal and external links (lychee-action)
 - **Spelling:** Prevents typos that could cause confusion (codespell)
-- **Accessibility (local build):** pa11y-ci with axe and htmlcs engines scans key pages against WCAG2AA on every PR and weekly
+- **Accessibility (local build):** The `Site check` job in [`accessibility.yml`](.github/workflows/accessibility.yml) checks eight key pages on every PR and weekly. It uses the [shared site check](https://github.com/mgifford/tune-my-repos/blob/main/ACCESSIBILITY.md) kept in the tune-my-repos repository.
+  - It fails on problems the live site does not already have: axe-core failures for WCAG 2.2 A and AA rules in light or dark mode, JavaScript errors, missing files and broken internal links.
+  - It lists results axe-core could not decide, and pages that scroll sideways at 320 CSS pixels, for a person to review.
+  - It does not test keyboard use, focus, forced colours or assistive technology. To see the results, open the job summary.
 - **Accessibility (GitHub Pages):** `github/accessibility-scanner` (axe-core) scans the live GitHub Pages site on every push to `main` and on a monthly schedule; violations are filed as GitHub Issues and can be assigned to GitHub Copilot for AI-powered fix suggestions
 
 **See:** [`.github/workflows/ci.yml`](.github/workflows/ci.yml), [`.github/workflows/accessibility.yml`](.github/workflows/accessibility.yml), and [`.github/workflows/axe-github-pages.yml`](.github/workflows/axe-github-pages.yml)
@@ -199,7 +202,6 @@ For a comprehensive, machine-readable list of vetted accessibility resources, se
 
 ### Tools and Testing
 - **[axe-core](https://github.com/dequelabs/axe-core)** - Open source accessibility testing engine
-- **[pa11y](https://pa11y.org/)** - Automated accessibility testing
 - **[Deque University](https://dequeuniversity.com/)** - Accessibility training and reference
 
 ### Government and Standards Bodies
