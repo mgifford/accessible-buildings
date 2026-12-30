@@ -19,9 +19,7 @@ This directory highlights the 2026 gold standards for digital accessibility, low
 
 **Why it matters:** It mandates that digital resilience must be equitable, moving from high-level theory to funded, inclusive local action.
 
-### [EN 301 549 (The European Standard for ICT Accessibility)](https://web.archive.org/web/20250523121811/https://www.etsi.org/human-factors-accessibility/en-301-549-v3-the-harmonized-european-standard-for-ict-accessibility)
-*The original page is no longer online. This link goes to a copy archived in May 2025.*
-
+### [EN 301 549 (The European Standard for ICT Accessibility)](https://en.wikipedia.org/wiki/EN_301_549)
 **Useful For:** Implementing a comprehensive digital standard that includes hardware (kiosks), mobile apps, and biometric systems.
 
 **Who it's for:** Developers, procurement officers, and UX designers.
