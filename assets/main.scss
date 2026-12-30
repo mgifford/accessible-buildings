@@ -860,7 +860,7 @@ table {
 
 .read-aloud-btn {
   background: var(--brand-color);
-  color: white;
+  color: var(--bg-color); // White on dark blue in light mode, near-black on light blue in dark mode
   border: 2px solid var(--brand-color);
   cursor: pointer;
   padding: 10px 16px;
@@ -893,13 +893,14 @@ table {
   }
 
   &.reading {
-    background: #d97706;
-    border-color: #d97706;
+    background: #92400e; // Dark enough for white text, also while the button pulses
+    border-color: #92400e;
+    color: white;
     animation: pulse 1.5s ease-in-out infinite;
 
     &:hover {
-      background: #b45309;
-      border-color: #b45309;
+      background: #78350f;
+      border-color: #78350f;
     }
   }
 }

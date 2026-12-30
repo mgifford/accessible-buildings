@@ -272,7 +272,7 @@ The quiet space becomes inaccessible when:
 
 ### Best Practice Guidance
 
-- [Queensland Government: Tips for Quiet Rooms](https://www.qld.gov.au/disability/community/awards-events/disability-action-week/tips-for-venues-events-and-performances/tips-for-event-organisers-and-venues/quiet-rooms) — Government guidance on providing quiet rooms at events and venues
+- [Queensland Government: Event resources and guidelines](https://www.qld.gov.au/government/events-awards-sponsorship/events/event-resources-and-guidelines) — Government guidance on accessible events, including quiet rooms and break areas. The page on quiet rooms this used to link to is no longer online
 - [Access-Ability: The Importance of Quiet Spaces and Sensory Considerations](https://buttondown.com/access-ability/archive/the-importance-of-quiet-spaces-and-sensory/) — Analysis of quiet space needs and design
 
 ### Related Framework Pages

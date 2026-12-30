@@ -13,7 +13,7 @@ Our goal is to meet the **World Wide Web Consortium (W3C) Web Content Accessibil
 
 ## How We Test
 To ensure we meet these standards, we use a combination of automated and manual testing methods:
-- **Automated Testing:** We run `pa11y-ci` with the `axe-core` engine on every change via GitHub Actions.
+- **Automated Testing:** We run `axe-core` on key pages, in light and dark mode, on every change via GitHub Actions.
 - **Manual Testing:** We perform periodic manual reviews, including keyboard-only navigation and screen reader testing.
 - **Link Integrity:** We use automated link checkers to ensure all content is reachable.
 
